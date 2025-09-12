@@ -1,0 +1,24 @@
+web development class
+
+1.run ctrl +alt+n
+2.comment ke loiye select and press ctrl+/ OR <!--  -->
+3.to print random 10 words write <p>Lorem10>
+4.<br> for next line 
+eg. "hello <br> world"
+5.<hr>
+6.<strong> </strong> for italics
+7.<em></em> for bold
+6 and 7 are new as 
+<b> </b>
+<i> </i>
+<hr> for horzonatl line
+<br> for line tab
+<a href="https://www.facebook.com/">facebook</a>
+target for opening link in new tab
+attribute(disc,circle,square,none
+
+
+LIST<li>: two types . ordered and unordered
+uynordered : <ul>
+ordered: <ol>
+roman{only for ordered list : <ol type="I"> </ol>
